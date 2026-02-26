@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Volley</string>
+    <string name="titulo">Listado de TODOs (API JSONPlaceholder</string>
+</resources>
